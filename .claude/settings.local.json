@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ipconfig getifaddr *)",
+      "Bash(flutter run *)",
+      "Bash(dart analyze *)",
+      "Bash(extract-text Дипломный_проект_AlmatyMeat.docx)",
+      "Read(//tmp/**)"
+    ]
+  }
+}

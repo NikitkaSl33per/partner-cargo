@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "backend"
+version = "0.1.0"
+description = "Partner Cargo backend"
+authors = ["Nikita Serdyuk <nikitkahilarious@gmail.com>"]
+readme = "README.md"
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12,<4.0"
+fastapi = "0.116.2"
+uvicorn = "0.35.0"
+python-multipart = "0.0.20"
+pydantic = "2.12.0"
+sqlalchemy = "2.0.44"
+aiosqlite = "0.21.0"
+alembic = "1.16.5"
+asyncpg = "0.30.0"
+psycopg2-binary = "2.9.11"
+pydantic-settings = "2.11.0"
+python-dotenv = "1.1.1"
+twilio = "9.8.0"
+passlib = "1.7.4"
+requests = "2.32.5"
+qrcode = {version = "^8.0", extras = ["pil"]}
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.1.0"
+isort = "^6.0.1"
+mypy = "^1.17.0"
+pytest = "^9.0.3"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

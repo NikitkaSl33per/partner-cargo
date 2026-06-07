@@ -1,0 +1,90 @@
+# ───────── Секреты (НИ В КОЕМ СЛУЧАЕ не пушить) ─────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ───────── Python ─────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# ───────── SQLite (локальные тестовые БД) ─────────
+*.db
+*.sqlite
+*.sqlite3
+test.db
+
+# ───────── Flutter / Dart ─────────
+app/frontend/.dart_tool/
+app/frontend/.packages
+app/frontend/.flutter-plugins
+app/frontend/.flutter-plugins-dependencies
+app/frontend/.pub-cache/
+app/frontend/.pub/
+app/frontend/build/
+app/frontend/.idea/
+app/frontend/.vscode/
+app/frontend/ios/Pods/
+app/frontend/ios/.symlinks/
+app/frontend/ios/Flutter/Flutter.framework
+app/frontend/ios/Flutter/Flutter.podspec
+app/frontend/android/.gradle/
+app/frontend/android/captures/
+app/frontend/android/local.properties
+app/frontend/android/key.properties
+app/frontend/android/app/debug
+app/frontend/android/app/profile
+app/frontend/android/app/release
+app/frontend/frontend.log
+app/frontend/frontend.err.log
+app/frontend/*.iml
+
+# ───────── Сборка APK / артефакты раздачи ─────────
+app/static/partnercargo.apk
+app/static/admin-web/
+
+# ───────── Логи ─────────
+*.log
+*.err
+*.err.log
+backend.log
+backend.err.log
+uvicorn.log
+uvicorn.err.log
+envtest.out
+envtest.err
+
+# ───────── Outputs / временные ─────────
+outputs/
+*.bak
+*.tmp
+
+# ───────── IDE / OS ─────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ───────── Node (если будет admin-web на React/Vite) ─────────
+node_modules/
+admin-react/node_modules/
+admin-react/dist/
+
+# ───────── Docker volume data ─────────
+postgres_data/
+pgdata/
